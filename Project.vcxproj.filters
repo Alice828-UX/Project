@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="01 基础输入输出">
+      <UniqueIdentifier>{CE1788C5-A622-4469-B38C-1EE7F556EDAB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02 表达式与运算符">
+      <UniqueIdentifier>{9602870A-66AE-4C00-9B2A-57B8E6733752}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03 分支结构">
+      <UniqueIdentifier>{97B2F37D-2AF1-4F90-B212-9DF22B4A6675}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04 循环结构">
+      <UniqueIdentifier>{317CD841-8756-4575-9379-E6A9D69B1031}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05 函数与库">
+      <UniqueIdentifier>{B7F25D66-9876-4970-931A-05D4CB284935}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06 数组与算法">
+      <UniqueIdentifier>{802FDF7F-70C9-44F9-BA57-B02D32521817}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08 指针基础">
+      <UniqueIdentifier>{1B41AF27-12D5-4EE8-BD6B-68CE0F922B41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="06 数组与算法\07 排序算法">
+      <UniqueIdentifier>{82322B47-DC6E-488A-A5E6-AA9AC7AEA72E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="09字符串">
+      <UniqueIdentifier>{1f7360db-68b9-415b-8928-fbea36622766}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="01_basic_io_scanf_name.cpp">
+      <Filter>01 基础输入输出</Filter>
+    </ClCompile>
+    <ClCompile Include="02_basic_io_sum_two_ints.cpp">
+      <Filter>01 基础输入输出</Filter>
+    </ClCompile>
+    <ClCompile Include="03_basic_io_read_two_ints.cpp">
+      <Filter>01 基础输入输出</Filter>
+    </ClCompile>
+    <ClCompile Include="04_basic_io_name_age_height.cpp">
+      <Filter>01 基础输入输出</Filter>
+    </ClCompile>
+    <ClCompile Include="05_basic_io_box_area_volume.cpp">
+      <Filter>01 基础输入输出</Filter>
+    </ClCompile>
+    <ClCompile Include="06_expr_birthday_day_of_year.cpp">
+      <Filter>02 表达式与运算符</Filter>
+    </ClCompile>
+    <ClCompile Include="07_expr_three_digit_split.cpp">
+      <Filter>02 表达式与运算符</Filter>
+    </ClCompile>
+    <ClCompile Include="08_expr_incdec_order.cpp">
+      <Filter>02 表达式与运算符</Filter>
+    </ClCompile>
+    <ClCompile Include="09_expr_conditional_assign.cpp">
+      <Filter>02 表达式与运算符</Filter>
+    </ClCompile>
+    <ClCompile Include="10_expr_ternary_nested.cpp">
+      <Filter>02 表达式与运算符</Filter>
+    </ClCompile>
+    <ClCompile Include="11_branch_if_logic.cpp">
+      <Filter>03 分支结构</Filter>
+    </ClCompile>
+    <ClCompile Include="12_branch_if_else_score.cpp">
+      <Filter>03 分支结构</Filter>
+    </ClCompile>
+    <ClCompile Include="13_branch_if_else_reward.cpp">
+      <Filter>03 分支结构</Filter>
+    </ClCompile>
+    <ClCompile Include="14_branch_switch_week_pillow.cpp">
+      <Filter>03 分支结构</Filter>
+    </ClCompile>
+    <ClCompile Include="15_branch_switch_season.cpp">
+      <Filter>03 分支结构</Filter>
+    </ClCompile>
+    <ClCompile Include="16_branch_switch_menu.cpp">
+      <Filter>03 分支结构</Filter>
+    </ClCompile>
+    <ClCompile Include="17_loop_for_sum_1_to_5.cpp">
+      <Filter>04 循环结构</Filter>
+    </ClCompile>
+    <ClCompile Include="18_loop_for_odd_sum_1_to_100.cpp">
+      <Filter>04 循环结构</Filter>
+    </ClCompile>
+    <ClCompile Include="19_loop_for_divisible_count.cpp">
+      <Filter>04 循环结构</Filter>
+    </ClCompile>
+    <ClCompile Include="20_loop_while_examples.cpp">
+      <Filter>04 循环结构</Filter>
+    </ClCompile>
+    <ClCompile Include="21_loop_break_continue.cpp">
+      <Filter>04 循环结构</Filter>
+    </ClCompile>
+    <ClCompile Include="22_loop_nested_print_prime.cpp">
+      <Filter>04 循环结构</Filter>
+    </ClCompile>
+    <ClCompile Include="23_loop_goto_function_intro.cpp">
+      <Filter>04 循环结构</Filter>
+    </ClCompile>
+    <ClCompile Include="24_func_void_param.cpp">
+      <Filter>05 函数与库</Filter>
+    </ClCompile>
+    <ClCompile Include="25_func_quarter_sum_compare.cpp">
+      <Filter>05 函数与库</Filter>
+    </ClCompile>
+    <ClCompile Include="26_lib_math_time.cpp">
+      <Filter>05 函数与库</Filter>
+    </ClCompile>
+    <ClCompile Include="27_lib_rand_guess_number.cpp">
+      <Filter>05 函数与库</Filter>
+    </ClCompile>
+    <ClCompile Include="28_array_address_traverse.cpp">
+      <Filter>06 数组与算法</Filter>
+    </ClCompile>
+    <ClCompile Include="29_array_pass_print.cpp">
+      <Filter>06 数组与算法</Filter>
+    </ClCompile>
+    <ClCompile Include="30_array_exercise_addition.cpp">
+      <Filter>06 数组与算法</Filter>
+    </ClCompile>
+    <ClCompile Include="31_array_random_stats.cpp">
+      <Filter>06 数组与算法</Filter>
+    </ClCompile>
+    <ClCompile Include="32_array_reverse.cpp">
+      <Filter>06 数组与算法</Filter>
+    </ClCompile>
+    <ClCompile Include="33_array_shuffle.cpp">
+      <Filter>06 数组与算法</Filter>
+    </ClCompile>
+    <ClCompile Include="34_array_linear_search.cpp">
+      <Filter>06 数组与算法</Filter>
+    </ClCompile>
+    <ClCompile Include="35_array_binary_search.cpp">
+      <Filter>06 数组与算法</Filter>
+    </ClCompile>
+    <ClCompile Include="36_sort_bubble.cpp">
+      <Filter>06 数组与算法\07 排序算法</Filter>
+    </ClCompile>
+    <ClCompile Include="37_sort_selection.cpp">
+      <Filter>06 数组与算法\07 排序算法</Filter>
+    </ClCompile>
+    <ClCompile Include="38_pointer_swap.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="39_pointer_static.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="40_pointer_re m v.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="char1.cpp">
+      <Filter>09字符串</Filter>
+    </ClCompile>
+    <ClCompile Include="41_pointer_detach.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
