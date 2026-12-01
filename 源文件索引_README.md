@@ -79,6 +79,19 @@
 | --- | --- | --- |
 | 38_pointer_swap.cpp | 指针定义、取址解引用与 swap 交换 | FileName38zhizhen.cpp |
 
+## 09 字符串
+| 文件 | 主题 | 原名 |
+| --- | --- | --- |
+| 42_string_template.cpp | 空模板：int main() 骨架（全部注释） | char1.cpp |
+| 43_string_traverse_pointer.cpp | 用指针逐个字符遍历字符串 | char2.cpp |
+| 44_string_names_array.cpp | 二维字符数组 / 指针数组存放 5 个学生名字 | char3.cpp |
+
+## 10 递归
+| 文件 | 主题 | 原名 |
+| --- | --- | --- |
+| 45_recursion_gcd.cpp | 递归 + 辗转相除法求最大公因数 | recursion1.cpp |
+| 46_recursion_reverse_number.cpp | 递归反转整数并输出 | recursion2.cpp |
+
 ---
 
 ## 备注

@@ -185,11 +185,11 @@
     <ClCompile Include="39_pointer_static.cpp" />
     <ClCompile Include="40_pointer_re m v.cpp" />
     <ClCompile Include="41_pointer_detach.cpp" />
-    <ClCompile Include="char1.cpp" />
-    <ClCompile Include="char2.cpp" />
-    <ClCompile Include="char3.cpp" />
-    <ClCompile Include="recursion1.cpp" />
-    <ClCompile Include="recursion2.cpp" />
+    <ClCompile Include="42_string_template.cpp" />
+    <ClCompile Include="43_string_traverse_pointer.cpp" />
+    <ClCompile Include="44_string_names_array.cpp" />
+    <ClCompile Include="45_recursion_gcd.cpp" />
+    <ClCompile Include="46_recursion_reverse_number.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

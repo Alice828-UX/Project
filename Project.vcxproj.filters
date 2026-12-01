@@ -36,6 +36,9 @@
     <Filter Include="09字符串">
       <UniqueIdentifier>{1f7360db-68b9-415b-8928-fbea36622766}</UniqueIdentifier>
     </Filter>
+    <Filter Include="10递归">
+      <UniqueIdentifier>{2C89D314-2F11-481A-804B-689C7671A1C3}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="01_basic_io_scanf_name.cpp">
@@ -158,11 +161,23 @@
     <ClCompile Include="40_pointer_re m v.cpp">
       <Filter>08 指针基础</Filter>
     </ClCompile>
-    <ClCompile Include="char1.cpp">
-      <Filter>09字符串</Filter>
-    </ClCompile>
     <ClCompile Include="41_pointer_detach.cpp">
       <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="42_string_template.cpp">
+      <Filter>09字符串</Filter>
+    </ClCompile>
+    <ClCompile Include="43_string_traverse_pointer.cpp">
+      <Filter>09字符串</Filter>
+    </ClCompile>
+    <ClCompile Include="44_string_names_array.cpp">
+      <Filter>09字符串</Filter>
+    </ClCompile>
+    <ClCompile Include="45_recursion_gcd.cpp">
+      <Filter>10递归</Filter>
+    </ClCompile>
+    <ClCompile Include="46_recursion_reverse_number.cpp">
+      <Filter>10递归</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
