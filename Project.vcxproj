@@ -186,6 +186,10 @@
     <ClCompile Include="40_pointer_re m v.cpp" />
     <ClCompile Include="41_pointer_detach.cpp" />
     <ClCompile Include="char1.cpp" />
+    <ClCompile Include="char2.cpp" />
+    <ClCompile Include="char3.cpp" />
+    <ClCompile Include="recursion1.cpp" />
+    <ClCompile Include="recursion2.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
