@@ -11,7 +11,7 @@ int main()
     unsigned long sum=0;
     int n;
     printf("input number:");
-    scanf("%d",&n);
+    scanf_s("%d",&n);
     for(int i=0;i<=n;i++)
     {
         sum+=fact(i);

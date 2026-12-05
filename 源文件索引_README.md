@@ -53,58 +53,62 @@
 | --- | --- | --- |
 | 24_func_void_param.cpp | 带参无返回值函数，按次数打印 | FileName24.cpp |
 | 25_func_quarter_sum_compare.cpp | 函数求季度营业额并比较大小 | FileName25.cpp |
-| 26_lib_math_time.cpp | math.h 与 time.h 常用库函数 | FileName26.cpp |
-| 27_lib_rand_guess_number.cpp | 随机数种子 + 猜数字游戏 | FileName27.cpp |
+| 26_func_factorial_sum.cpp | 求 1!+2!+…+n!（函数求阶乘 + 循环累加） | _func_factorial_sum.cpp |
+| 27_lib_math_time.cpp | math.h 与 time.h 常用库函数 | FileName26.cpp |
+| 28_lib_rand_guess_number.cpp | 随机数种子 + 猜数字游戏 | FileName27.cpp |
 
 ## 06 数组与算法
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 28_array_address_traverse.cpp | 数组定义、遍历与元素内存地址 | FileName28.cpp |
-| 29_array_pass_print.cpp | 数组作为函数参数传入并打印 | FileName29.cpp |
-| 30_array_exercise_addition.cpp | 随机出加/减法题并去重 | FileName30.cpp |
-| 31_array_random_stats.cpp | 随机不重复数组：求和、均值、计数 | FileName31（3th.important).cpp |
-| 32_array_reverse.cpp | 录入数组后原地反转 | FileName32.cpp |
-| 33_array_shuffle.cpp | 数组随机打乱（洗牌） | FileName33.cpp |
-| 34_array_linear_search.cpp | 顺序查找与自定义查找函数 | FileName34.cpp |
-| 35_array_binary_search.cpp | 二分查找（折半查找） | FileName35.cpp |
+| 29_array_address_traverse.cpp | 数组定义、遍历与元素内存地址 | FileName28.cpp |
+| 30_array_pass_print.cpp | 数组作为函数参数传入并打印 | FileName29.cpp |
+| 31_array_exercise_addition.cpp | 随机出加/减法题并去重 | FileName30.cpp |
+| 32_array_random_stats.cpp | 随机不重复数组：求和、均值、计数 | FileName31（3th.important).cpp |
+| 33_array_reverse.cpp | 录入数组后原地反转 | FileName32.cpp |
+| 34_array_shuffle.cpp | 数组随机打乱（洗牌） | FileName33.cpp |
+| 35_array_linear_search.cpp | 顺序查找与自定义查找函数 | FileName34.cpp |
+| 36_array_binary_search.cpp | 二分查找（折半查找） | FileName35.cpp |
 
 ## 07 排序算法
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 36_sort_bubble.cpp | 冒泡排序 | FileName36.cpp |
-| 37_sort_selection.cpp | 选择排序 | FileName37.cpp |
+| 37_sort_bubble.cpp | 冒泡排序 | FileName36.cpp |
+| 38_sort_selection.cpp | 选择排序 | FileName37.cpp |
 
 ## 08 指针基础
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 38_pointer_swap.cpp | 指针定义、取址解引用与 swap 交换 | FileName38zhizhen.cpp |
-| 39_pointer_static.cpp | static 局部变量：函数结束仍保留，可安全返回地址 | — |
-| 40_pointer_re m v.cpp | 指针作输出参数：一次求数组最大值与最小值 | — |
-| 41_pointer_detach.cpp | 用指针把「计算结果」与「计算状态」分开（求余数） | — |
-| 42_pointer_advanced.cpp | 指针运算（步长、加减）、野指针与悬空指针 | 42_pointer_advanced.cpp |
+| 39_pointer_swap.cpp | 指针定义、取址解引用与 swap 交换 | FileName38zhizhen.cpp |
+| 40_pointer_static.cpp | static 局部变量：函数结束仍保留，可安全返回地址 | — |
+| 41_pointer_re m v.cpp | 指针作输出参数：一次求数组最大值与最小值 | — |
+| 42_pointer_detach.cpp | 用指针把「计算结果」与「计算状态」分开（求余数） | — |
+| 43_pointer_advanced.cpp | 指针运算（步长、加减）、野指针与悬空指针 | 42_pointer_advanced.cpp |
 
 ## 09 字符串
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 43_string_template.cpp | 空模板：int main() 骨架（全部注释） | char1.cpp |
-| 44_string_traverse_pointer.cpp | 用指针逐个字符遍历字符串 | char2.cpp |
-| 45_string_names_array.cpp | 二维字符数组 / 指针数组存放 5 个学生名字 | char3.cpp |
-| 46_string_function_array.cpp | 字符串常用函数：strlen / strcat_s / strcpy_s / strcmp / _strlwr_s / _strupr_s | 45_string_function_array.cpp |
-| 47_string_login_array.cpp | 模拟登录：strcmp 校验用户名密码，最多三次机会 | 46_string_login_array.cpp |
-| 48_string_count_array.cpp | 统计字符串中大写字母、小写字母、数字字符的个数 | 47_string_count_arry.cpp |
+| 44_string_template.cpp | 空模板：int main() 骨架（全部注释） | char1.cpp |
+| 45_string_traverse_pointer.cpp | 用指针逐个字符遍历字符串 | char2.cpp |
+| 46_string_names_array.cpp | 二维字符数组 / 指针数组存放 5 个学生名字 | char3.cpp |
+| 47_string_function_array.cpp | 字符串常用函数：strlen / strcat_s / strcpy_s / strcmp / _strlwr_s / _strupr_s | 45_string_function_array.cpp |
+| 48_string_login_array.cpp | 模拟登录：strcmp 校验用户名密码，最多三次机会 | 46_string_login_array.cpp |
+| 49_string_count_array.cpp | 统计字符串中大写字母、小写字母、数字字符的个数 | 47_string_count_arry.cpp |
 
 ## 10 递归
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 49_recursion_gcd.cpp | 递归 + 辗转相除法求最大公因数 | recursion1.cpp |
-| 50_recursion_reverse_number.cpp | 递归反转整数并按位输出 | recursion2.cpp |
+| 50_recursion_gcd.cpp | 递归 + 辗转相除法求最大公因数 | recursion1.cpp |
+| 51_recursion_reverse_number.cpp | 递归反转整数并按位输出 | recursion2.cpp |
 
 ---
 
 ## 备注
-- 39–41、43–50 号文件里的代码整体被注释掉了（学习笔记形态）；42_pointer_advanced.cpp 为未注释的可运行代码。
+- 26_func_factorial_sum.cpp 与 43_pointer_advanced.cpp 是未注释的可运行代码；其余文件里的代码整体被注释掉了（学习笔记形态）。
+- 一个工程只能有一个 main，所以 26_func_factorial_sum.cpp 在工程里设为「从生成中排除」（ExcludedFromBuild），
+  当前实际参与生成和运行的是 43_pointer_advanced.cpp；要用别的文件做练习时，改这两个文件的排除勾选即可。
 - 重新整理后已用 MSBuild 验证：Debug|x64 与 Debug|Win32 两个配置均编译并链接成功。
 - 原始文件的完整备份在：C:\Users\江晚正愁余\Downloads\life\backup_Project3_20261124\Project3
 - 2026-11-27：解决方案/工程文件由 Project3.* 改名为 Project.*，旧的构建产物（Debug、x64、Project3 三个文件夹里的旧 FileName*.obj 等）已移到
   C:\Users\江晚正愁余\Downloads\life\backup_Project_rename_20261127\，源文件本身没有任何改动。
-- 2026-12-05：为让指针章节续上 42 号，字符串整体后移为 43–48、递归后移为 49–50；新增的 45/46/47 号文件同步改名，其中 47_string_count_arry.cpp 修正拼写为 48_string_count_array.cpp。
+- 2026-12-05（一）：为让指针进阶接在指针章节末尾，字符串与递归整体后移一位；新增的字符串文件按 45/46/47 编号登记，其中 47_string_count_arry.cpp 修正拼写为 48_string_count_array.cpp。
+- 2026-12-05（二）：25.5_func_factorial_sum.cpp 改为 26_func_factorial_sum.cpp，其后编号全部顺延 +1（26→27 … 50→51），指针进阶由 42 变为 43。
