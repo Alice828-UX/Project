@@ -164,19 +164,31 @@
     <ClCompile Include="41_pointer_detach.cpp">
       <Filter>08 指针基础</Filter>
     </ClCompile>
-    <ClCompile Include="42_string_template.cpp">
+    <ClCompile Include="42_pointer_advanced.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="43_string_template.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="43_string_traverse_pointer.cpp">
+    <ClCompile Include="44_string_traverse_pointer.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="44_string_names_array.cpp">
+    <ClCompile Include="45_string_names_array.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="45_recursion_gcd.cpp">
+    <ClCompile Include="46_string_function_array.cpp">
+      <Filter>09字符串</Filter>
+    </ClCompile>
+    <ClCompile Include="47_string_login_array.cpp">
+      <Filter>09字符串</Filter>
+    </ClCompile>
+    <ClCompile Include="48_string_count_array.cpp">
+      <Filter>09字符串</Filter>
+    </ClCompile>
+    <ClCompile Include="49_recursion_gcd.cpp">
       <Filter>10递归</Filter>
     </ClCompile>
-    <ClCompile Include="46_recursion_reverse_number.cpp">
+    <ClCompile Include="50_recursion_reverse_number.cpp">
       <Filter>10递归</Filter>
     </ClCompile>
   </ItemGroup>

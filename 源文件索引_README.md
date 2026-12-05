@@ -78,25 +78,33 @@
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
 | 38_pointer_swap.cpp | 指针定义、取址解引用与 swap 交换 | FileName38zhizhen.cpp |
+| 39_pointer_static.cpp | static 局部变量：函数结束仍保留，可安全返回地址 | — |
+| 40_pointer_re m v.cpp | 指针作输出参数：一次求数组最大值与最小值 | — |
+| 41_pointer_detach.cpp | 用指针把「计算结果」与「计算状态」分开（求余数） | — |
+| 42_pointer_advanced.cpp | 指针运算（步长、加减）、野指针与悬空指针 | 42_pointer_advanced.cpp |
 
 ## 09 字符串
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 42_string_template.cpp | 空模板：int main() 骨架（全部注释） | char1.cpp |
-| 43_string_traverse_pointer.cpp | 用指针逐个字符遍历字符串 | char2.cpp |
-| 44_string_names_array.cpp | 二维字符数组 / 指针数组存放 5 个学生名字 | char3.cpp |
+| 43_string_template.cpp | 空模板：int main() 骨架（全部注释） | char1.cpp |
+| 44_string_traverse_pointer.cpp | 用指针逐个字符遍历字符串 | char2.cpp |
+| 45_string_names_array.cpp | 二维字符数组 / 指针数组存放 5 个学生名字 | char3.cpp |
+| 46_string_function_array.cpp | 字符串常用函数：strlen / strcat_s / strcpy_s / strcmp / _strlwr_s / _strupr_s | 45_string_function_array.cpp |
+| 47_string_login_array.cpp | 模拟登录：strcmp 校验用户名密码，最多三次机会 | 46_string_login_array.cpp |
+| 48_string_count_array.cpp | 统计字符串中大写字母、小写字母、数字字符的个数 | 47_string_count_arry.cpp |
 
 ## 10 递归
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 45_recursion_gcd.cpp | 递归 + 辗转相除法求最大公因数 | recursion1.cpp |
-| 46_recursion_reverse_number.cpp | 递归反转整数并输出 | recursion2.cpp |
+| 49_recursion_gcd.cpp | 递归 + 辗转相除法求最大公因数 | recursion1.cpp |
+| 50_recursion_reverse_number.cpp | 递归反转整数并按位输出 | recursion2.cpp |
 
 ---
 
 ## 备注
-- 除 38_pointer_swap.cpp 外，其余文件里的代码原本就整体被注释掉了（学习笔记形态），整理时未改动。
+- 39–41、43–50 号文件里的代码整体被注释掉了（学习笔记形态）；42_pointer_advanced.cpp 为未注释的可运行代码。
 - 重新整理后已用 MSBuild 验证：Debug|x64 与 Debug|Win32 两个配置均编译并链接成功。
 - 原始文件的完整备份在：C:\Users\江晚正愁余\Downloads\life\backup_Project3_20261124\Project3
 - 2026-11-27：解决方案/工程文件由 Project3.* 改名为 Project.*，旧的构建产物（Debug、x64、Project3 三个文件夹里的旧 FileName*.obj 等）已移到
   C:\Users\江晚正愁余\Downloads\life\backup_Project_rename_20261127\，源文件本身没有任何改动。
+- 2026-12-05：为让指针章节续上 42 号，字符串整体后移为 43–48、递归后移为 49–50；新增的 45/46/47 号文件同步改名，其中 47_string_count_arry.cpp 修正拼写为 48_string_count_array.cpp。
