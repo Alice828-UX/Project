@@ -149,49 +149,61 @@
     <ClCompile Include="36_array_binary_search.cpp">
       <Filter>06 数组与算法</Filter>
     </ClCompile>
-    <ClCompile Include="37_sort_bubble.cpp">
+    <ClCompile Include="37_arry_double.cpp">
+      <Filter>06 数组与算法</Filter>
+    </ClCompile>
+    <ClCompile Include="38_sort_bubble.cpp">
       <Filter>07 排序算法</Filter>
     </ClCompile>
-    <ClCompile Include="38_sort_selection.cpp">
+    <ClCompile Include="39_sort_selection.cpp">
       <Filter>07 排序算法</Filter>
     </ClCompile>
-    <ClCompile Include="39_pointer_swap.cpp">
+    <ClCompile Include="40_pointer_swap.cpp">
       <Filter>08 指针基础</Filter>
     </ClCompile>
-    <ClCompile Include="40_pointer_static.cpp">
+    <ClCompile Include="41_pointer_static.cpp">
       <Filter>08 指针基础</Filter>
     </ClCompile>
-    <ClCompile Include="41_pointer_re m v.cpp">
+    <ClCompile Include="42_pointer_re m v.cpp">
       <Filter>08 指针基础</Filter>
     </ClCompile>
-    <ClCompile Include="42_pointer_detach.cpp">
+    <ClCompile Include="43_pointer_detach.cpp">
       <Filter>08 指针基础</Filter>
     </ClCompile>
-    <ClCompile Include="43_pointer_advanced.cpp">
+    <ClCompile Include="44_pointer_advanced.cpp">
       <Filter>08 指针基础</Filter>
     </ClCompile>
-    <ClCompile Include="44_string_template.cpp">
+    <ClCompile Include="45_pointer_void.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="46_pointer_double.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="47_pointer_array.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="51_string_template.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="45_string_traverse_pointer.cpp">
+    <ClCompile Include="52_string_traverse_pointer.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="46_string_names_array.cpp">
+    <ClCompile Include="53_string_names_array.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="47_string_function_array.cpp">
+    <ClCompile Include="54_string_function_array.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="48_string_login_array.cpp">
+    <ClCompile Include="55_string_login_array.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="49_string_count_array.cpp">
+    <ClCompile Include="56_string_count_array.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="50_recursion_gcd.cpp">
+    <ClCompile Include="57_recursion_gcd.cpp">
       <Filter>10递归</Filter>
     </ClCompile>
-    <ClCompile Include="51_recursion_reverse_number.cpp">
+    <ClCompile Include="58_recursion_reverse_number.cpp">
       <Filter>10递归</Filter>
     </ClCompile>
   </ItemGroup>

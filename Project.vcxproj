@@ -143,7 +143,7 @@
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
-  <ItemGroup>
+    <ItemGroup>
     <ClCompile Include="01_basic_io_scanf_name.cpp" />
     <ClCompile Include="02_basic_io_sum_two_ints.cpp" />
     <ClCompile Include="03_basic_io_read_two_ints.cpp" />
@@ -169,9 +169,7 @@
     <ClCompile Include="23_loop_goto_function_intro.cpp" />
     <ClCompile Include="24_func_void_param.cpp" />
     <ClCompile Include="25_func_quarter_sum_compare.cpp" />
-    <ClCompile Include="26_func_factorial_sum.cpp">
-      <ExcludedFromBuild>true</ExcludedFromBuild>
-    </ClCompile>
+    <ClCompile Include="26_func_factorial_sum.cpp" />
     <ClCompile Include="27_lib_math_time.cpp" />
     <ClCompile Include="28_lib_rand_guess_number.cpp" />
     <ClCompile Include="29_array_address_traverse.cpp" />
@@ -182,21 +180,25 @@
     <ClCompile Include="34_array_shuffle.cpp" />
     <ClCompile Include="35_array_linear_search.cpp" />
     <ClCompile Include="36_array_binary_search.cpp" />
-    <ClCompile Include="37_sort_bubble.cpp" />
-    <ClCompile Include="38_sort_selection.cpp" />
-    <ClCompile Include="39_pointer_swap.cpp" />
-    <ClCompile Include="40_pointer_static.cpp" />
-    <ClCompile Include="41_pointer_re m v.cpp" />
-    <ClCompile Include="42_pointer_detach.cpp" />
-    <ClCompile Include="43_pointer_advanced.cpp" />
-    <ClCompile Include="44_string_template.cpp" />
-    <ClCompile Include="45_string_traverse_pointer.cpp" />
-    <ClCompile Include="46_string_names_array.cpp" />
-    <ClCompile Include="47_string_function_array.cpp" />
-    <ClCompile Include="48_string_login_array.cpp" />
-    <ClCompile Include="49_string_count_array.cpp" />
-    <ClCompile Include="50_recursion_gcd.cpp" />
-    <ClCompile Include="51_recursion_reverse_number.cpp" />
+    <ClCompile Include="37_arry_double.cpp" />
+    <ClCompile Include="38_sort_bubble.cpp" />
+    <ClCompile Include="39_sort_selection.cpp" />
+    <ClCompile Include="40_pointer_swap.cpp" />
+    <ClCompile Include="41_pointer_static.cpp" />
+    <ClCompile Include="42_pointer_re m v.cpp" />
+    <ClCompile Include="43_pointer_detach.cpp" />
+    <ClCompile Include="44_pointer_advanced.cpp" />
+    <ClCompile Include="45_pointer_void.cpp" />
+    <ClCompile Include="46_pointer_double.cpp" />
+    <ClCompile Include="47_pointer_array.cpp" />
+    <ClCompile Include="51_string_template.cpp" />
+    <ClCompile Include="52_string_traverse_pointer.cpp" />
+    <ClCompile Include="53_string_names_array.cpp" />
+    <ClCompile Include="54_string_function_array.cpp" />
+    <ClCompile Include="55_string_login_array.cpp" />
+    <ClCompile Include="56_string_count_array.cpp" />
+    <ClCompile Include="57_recursion_gcd.cpp" />
+    <ClCompile Include="58_recursion_reverse_number.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

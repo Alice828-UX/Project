@@ -68,47 +68,54 @@
 | 34_array_shuffle.cpp | 数组随机打乱（洗牌） | FileName33.cpp |
 | 35_array_linear_search.cpp | 顺序查找与自定义查找函数 | FileName34.cpp |
 | 36_array_binary_search.cpp | 二分查找（折半查找） | FileName35.cpp |
+| 37_arry_double.cpp | 二维数组：定义格式与遍历（索引 + 指针） | — |
 
 ## 07 排序算法
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 37_sort_bubble.cpp | 冒泡排序 | FileName36.cpp |
-| 38_sort_selection.cpp | 选择排序 | FileName37.cpp |
+| 38_sort_bubble.cpp | 冒泡排序 | FileName36.cpp |
+| 39_sort_selection.cpp | 选择排序 | FileName37.cpp |
 
 ## 08 指针基础
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 39_pointer_swap.cpp | 指针定义、取址解引用与 swap 交换 | FileName38zhizhen.cpp |
-| 40_pointer_static.cpp | static 局部变量：函数结束仍保留，可安全返回地址 | — |
-| 41_pointer_re m v.cpp | 指针作输出参数：一次求数组最大值与最小值 | — |
-| 42_pointer_detach.cpp | 用指针把「计算结果」与「计算状态」分开（求余数） | — |
-| 43_pointer_advanced.cpp | 指针运算（步长、加减）、野指针与悬空指针 | 42_pointer_advanced.cpp |
+| 40_pointer_swap.cpp | 指针定义、取址解引用与 swap 交换 | FileName38zhizhen.cpp |
+| 41_pointer_static.cpp | static 局部变量：函数结束仍保留，可安全返回地址 | — |
+| 42_pointer_re m v.cpp | 指针作输出参数：一次求数组最大值与最小值 | — |
+| 43_pointer_detach.cpp | 用指针把「计算结果」与「计算状态」分开（求余数） | — |
+| 44_pointer_advanced.cpp | 指针运算（步长、加减）、野指针与悬空指针 | 43_pointer_advanced.cpp |
+| 45_pointer_void.cpp | void 类型指针：可接收任意类型地址，打破类型限制 | — |
+| 46_pointer_double.cpp | 二级指针：操作一级指针记录的地址 | — |
+| 47_pointer_array.cpp | 用指针遍历数组（首地址、指针加减） | — |
 
 ## 09 字符串
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 44_string_template.cpp | 空模板：int main() 骨架（全部注释） | char1.cpp |
-| 45_string_traverse_pointer.cpp | 用指针逐个字符遍历字符串 | char2.cpp |
-| 46_string_names_array.cpp | 二维字符数组 / 指针数组存放 5 个学生名字 | char3.cpp |
-| 47_string_function_array.cpp | 字符串常用函数：strlen / strcat_s / strcpy_s / strcmp / _strlwr_s / _strupr_s | 45_string_function_array.cpp |
-| 48_string_login_array.cpp | 模拟登录：strcmp 校验用户名密码，最多三次机会 | 46_string_login_array.cpp |
-| 49_string_count_array.cpp | 统计字符串中大写字母、小写字母、数字字符的个数 | 47_string_count_arry.cpp |
+| 51_string_template.cpp | 空模板：int main() 骨架（全部注释） | char1.cpp |
+| 52_string_traverse_pointer.cpp | 用指针逐个字符遍历字符串 | char2.cpp |
+| 53_string_names_array.cpp | 二维字符数组 / 指针数组存放 5 个学生名字 | char3.cpp |
+| 54_string_function_array.cpp | 字符串常用函数：strlen / strcat_s / strcpy_s / strcmp / _strlwr_s / _strupr_s | 45_string_function_array.cpp |
+| 55_string_login_array.cpp | 模拟登录：strcmp 校验用户名密码，最多三次机会 | 46_string_login_array.cpp |
+| 56_string_count_array.cpp | 统计字符串中大写字母、小写字母、数字字符的个数 | 47_string_count_arry.cpp |
 
 ## 10 递归
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 50_recursion_gcd.cpp | 递归 + 辗转相除法求最大公因数 | recursion1.cpp |
-| 51_recursion_reverse_number.cpp | 递归反转整数并按位输出 | recursion2.cpp |
+| 57_recursion_gcd.cpp | 递归 + 辗转相除法求最大公因数 | recursion1.cpp |
+| 58_recursion_reverse_number.cpp | 递归反转整数并按位输出 | recursion2.cpp |
 
 ---
 
 ## 备注
-- 26_func_factorial_sum.cpp 与 43_pointer_advanced.cpp 是未注释的可运行代码；其余文件里的代码整体被注释掉了（学习笔记形态）。
-- 一个工程只能有一个 main，所以 26_func_factorial_sum.cpp 在工程里设为「从生成中排除」（ExcludedFromBuild），
-  当前实际参与生成和运行的是 43_pointer_advanced.cpp；要用别的文件做练习时，改这两个文件的排除勾选即可。
+- 目前只有 26_func_factorial_sum.cpp 里的代码是未注释的（全工程唯一一个 int main），其余文件里的代码整体被注释掉了（学习笔记形态）。
+- 一个工程只能有一个 main：要运行别的文件，先把它取消注释，再把 26_func_factorial_sum.cpp 设为「从生成中排除」
+  （右键文件 → 属性 → 从生成中排除 = 是）；反过来切换即可。
 - 重新整理后已用 MSBuild 验证：Debug|x64 与 Debug|Win32 两个配置均编译并链接成功。
 - 原始文件的完整备份在：C:\Users\江晚正愁余\Downloads\life\backup_Project3_20261124\Project3
-- 2026-11-27：解决方案/工程文件由 Project3.* 改名为 Project.*，旧的构建产物（Debug、x64、Project3 三个文件夹里的旧 FileName*.obj 等）已移到
+- 2026-11-27：解决方案/工程文件由 Project3.* 改名为 Project.*，旧的构建产物已移到
   C:\Users\江晚正愁余\Downloads\life\backup_Project_rename_20261127\，源文件本身没有任何改动。
-- 2026-12-05（一）：为让指针进阶接在指针章节末尾，字符串与递归整体后移一位；新增的字符串文件按 45/46/47 编号登记，其中 47_string_count_arry.cpp 修正拼写为 48_string_count_array.cpp。
-- 2026-12-05（二）：25.5_func_factorial_sum.cpp 改为 26_func_factorial_sum.cpp，其后编号全部顺延 +1（26→27 … 50→51），指针进阶由 42 变为 43。
+- 2026-12-05（一）：为让指针进阶接在指针章节末尾，字符串与递归整体后移一位。
+- 2026-12-05（二）：25.5_func_factorial_sum.cpp 改为 26_func_factorial_sum.cpp，其后编号全部顺延 +1。
+- 2026-12-09：06 数组与算法 末尾插入 37_arry_double.cpp（二维数组），其后编号全部顺延 +1；
+  指针章节新增 45_pointer_void / 46_pointer_double / 47_pointer_array；字符串章节整体后移到 51–56，递归后移到 57–58。
+  指针章节后续课时的三个空占位文件（48/49/50）只保留在本地，没有上传 GitHub。
