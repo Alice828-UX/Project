@@ -191,6 +191,9 @@
     <ClCompile Include="45_pointer_void.cpp" />
     <ClCompile Include="46_pointer_double.cpp" />
     <ClCompile Include="47_pointer_array.cpp" />
+    <ClCompile Include="48_pointer_double_arry_37.cpp" />
+    <ClCompile Include="49_pointer_function.cpp" />
+    <ClCompile Include="50_pointer_function_2.cpp" />
     <ClCompile Include="51_string_template.cpp" />
     <ClCompile Include="52_string_traverse_pointer.cpp" />
     <ClCompile Include="53_string_names_array.cpp" />

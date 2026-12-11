@@ -87,6 +87,9 @@
 | 45_pointer_void.cpp | void 类型指针：可接收任意类型地址，打破类型限制 | — |
 | 46_pointer_double.cpp | 二级指针：操作一级指针记录的地址 | — |
 | 47_pointer_array.cpp | 用指针遍历数组（首地址、指针加减） | — |
+| 48_pointer_double_arry_37.cpp | 指针与二维数组：数组指针 int(*p)[5] 逐行遍历 + 指针数组遍历 | 47_pointer_double_arry_37.cpp |
+| 49_pointer_function.cpp | 函数指针：定义指向函数的指针并按地址调用 | 49_pointer_.cpp |
+| 50_pointer_function_2.cpp | 函数指针数组：加减乘除四则运算分派器 | 50_pointer_.cpp |
 
 ## 09 字符串
 | 文件 | 主题 | 原名 |
@@ -107,10 +110,10 @@
 ---
 
 ## 备注
-- 目前只有 26_func_factorial_sum.cpp 里的代码是未注释的（全工程唯一一个 int main），其余文件里的代码整体被注释掉了（学习笔记形态）。
-- 一个工程只能有一个 main：要运行别的文件，先把它取消注释，再把 26_func_factorial_sum.cpp 设为「从生成中排除」
-  （右键文件 → 属性 → 从生成中排除 = 是）；反过来切换即可。
-- 重新整理后已用 MSBuild 验证：Debug|x64 与 Debug|Win32 两个配置均编译并链接成功。
+- 目前所有 .cpp 里的代码都是整体注释掉的学习笔记形态，工程里**没有**未注释的 int main，所以直接生成会在链接阶段报 LNK2019。
+- 一个工程只能有一个 main：要运行某个文件，先取消它的注释，并确保同一时刻只有它一个 main；
+  若两个文件都要保留 main，就右键其中一个 → 属性 → 从生成中排除 = 是。
+- 重新整理后已用 MSBuild 验证：Debug|x64 的 58 个 .cpp 全部编译通过（现代码全注释，链接需先启用一个 main）。
 - 原始文件的完整备份在：C:\Users\江晚正愁余\Downloads\life\backup_Project3_20261124\Project3
 - 2026-11-27：解决方案/工程文件由 Project3.* 改名为 Project.*，旧的构建产物已移到
   C:\Users\江晚正愁余\Downloads\life\backup_Project_rename_20261127\，源文件本身没有任何改动。

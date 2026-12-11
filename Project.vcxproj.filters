@@ -182,6 +182,15 @@
     <ClCompile Include="47_pointer_array.cpp">
       <Filter>08 指针基础</Filter>
     </ClCompile>
+    <ClCompile Include="48_pointer_double_arry_37.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="49_pointer_function.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
+    <ClCompile Include="50_pointer_function_2.cpp">
+      <Filter>08 指针基础</Filter>
+    </ClCompile>
     <ClCompile Include="51_string_template.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
