@@ -39,6 +39,12 @@
     <Filter Include="10递归">
       <UniqueIdentifier>{2C89D314-2F11-481A-804B-689C7671A1C3}</UniqueIdentifier>
     </Filter>
+    <Filter Include="11结构体">
+      <UniqueIdentifier>{0675eb21-9247-4e25-864f-2286b0ba67c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="12 共用（同）体/联合体">
+      <UniqueIdentifier>{1f1b440f-2056-4b4c-9af9-5fd6c1284e41}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="01_basic_io_scanf_name.cpp">
@@ -191,29 +197,53 @@
     <ClCompile Include="50_pointer_function_2.cpp">
       <Filter>08 指针基础</Filter>
     </ClCompile>
-    <ClCompile Include="51_string_template.cpp">
+    <ClCompile Include="51_string_traverse_pointer.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="52_string_traverse_pointer.cpp">
+    <ClCompile Include="52_string_names_array.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="53_string_names_array.cpp">
+    <ClCompile Include="53_string_function_array.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="54_string_function_array.cpp">
+    <ClCompile Include="54_string_login_array.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="55_string_login_array.cpp">
+    <ClCompile Include="55_string_count_array.cpp">
       <Filter>09字符串</Filter>
     </ClCompile>
-    <ClCompile Include="56_string_count_array.cpp">
-      <Filter>09字符串</Filter>
-    </ClCompile>
-    <ClCompile Include="57_recursion_gcd.cpp">
+    <ClCompile Include="56_recursion_gcd.cpp">
       <Filter>10递归</Filter>
     </ClCompile>
-    <ClCompile Include="58_recursion_reverse_number.cpp">
+    <ClCompile Include="57_recursion_reverse_number.cpp">
       <Filter>10递归</Filter>
+    </ClCompile>
+    <ClCompile Include="58_struct.cpp">
+      <Filter>11结构体</Filter>
+    </ClCompile>
+    <ClCompile Include="59_struct_arry.cpp">
+      <Filter>11结构体</Filter>
+    </ClCompile>
+    <ClCompile Include="60_struct_alias.cpp">
+      <Filter>11结构体</Filter>
+    </ClCompile>
+    <ClCompile Include="61_struct_pointer.cpp">
+      <Filter>11结构体</Filter>
+    </ClCompile>
+    <ClCompile Include="62_struct_nest.cpp">
+      <Filter>11结构体</Filter>
+    </ClCompile>
+    <ClCompile Include="63_struct_practise.cpp">
+      <Filter>11结构体</Filter>
+    </ClCompile>
+    <ClCompile Include="64_struct_memory.cpp">
+      <Filter>11结构体</Filter>
+    </ClCompile>
+    <ClCompile Include="65_union.cpp">
+      <Filter>12 共用（同）体/联合体</Filter>
+    </ClCompile>
+    <ClCompile Include="66_union.cpp">
+      <Filter>12 共用（同）体/联合体</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

@@ -1,9 +1,9 @@
 ﻿# Project 源文件索引（学习笔记分类整理）
 
-> 整理日期：2026-11-24（2026-11-27 统一解决方案/工程名为 Project）
+> 整理日期：2026-11-24（2026-11-27 统一解决方案/工程名为 Project；2026-12-20 更新）
 > 说明：原文件名为 FileName1.cpp ~ FileName38zhizhen.cpp，现按「章节号_分类_主题」重命名，
 > 每个文件顶部都加了「分类 / 主题 / 原名」说明注释。原文件中的代码与注释一字未改。
-> 在 Visual Studio 的「解决方案资源管理器」里，这些文件已按 8 个筛选器分组显示。
+> 在 Visual Studio 的「解决方案资源管理器」里，这些文件已按章节筛选器（当前 12 个）分组显示。
 
 ## 怎么打开
 - 双击 `C:\Users\江晚正愁余\source\repos\Project\Project.slnx`（Visual Studio 2026）。
@@ -94,18 +94,34 @@
 ## 09 字符串
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 51_string_template.cpp | 空模板：int main() 骨架（全部注释） | char1.cpp |
-| 52_string_traverse_pointer.cpp | 用指针逐个字符遍历字符串 | char2.cpp |
-| 53_string_names_array.cpp | 二维字符数组 / 指针数组存放 5 个学生名字 | char3.cpp |
-| 54_string_function_array.cpp | 字符串常用函数：strlen / strcat_s / strcpy_s / strcmp / _strlwr_s / _strupr_s | 45_string_function_array.cpp |
-| 55_string_login_array.cpp | 模拟登录：strcmp 校验用户名密码，最多三次机会 | 46_string_login_array.cpp |
-| 56_string_count_array.cpp | 统计字符串中大写字母、小写字母、数字字符的个数 | 47_string_count_arry.cpp |
+| 51_string_traverse_pointer.cpp | 用指针逐个字符遍历字符串 | char2.cpp |
+| 52_string_names_array.cpp | 二维字符数组 / 指针数组存放 5 个学生名字 | char3.cpp |
+| 53_string_function_array.cpp | 字符串常用函数：strlen / strcat_s / strcpy_s / strcmp / _strlwr_s / _strupr_s | 45_string_function_array.cpp |
+| 54_string_login_array.cpp | 模拟登录：strcmp 校验用户名密码，最多三次机会 | 46_string_login_array.cpp |
+| 55_string_count_array.cpp | 统计字符串中大写字母、小写字母、数字字符的个数 | 47_string_count_arry.cpp |
 
 ## 10 递归
 | 文件 | 主题 | 原名 |
 | --- | --- | --- |
-| 57_recursion_gcd.cpp | 递归 + 辗转相除法求最大公因数 | recursion1.cpp |
-| 58_recursion_reverse_number.cpp | 递归反转整数并按位输出 | recursion2.cpp |
+| 56_recursion_gcd.cpp | 递归 + 辗转相除法求最大公因数 | recursion1.cpp |
+| 57_recursion_reverse_number.cpp | 递归反转整数并按位输出 | recursion2.cpp |
+
+## 11 结构体
+| 文件 | 主题 | 原名 |
+| --- | --- | --- |
+| 58_struct.cpp | 结构体定义与成员赋值：用结构体封装姓名、年龄、性别、身高 | — |
+| 59_struct_arry.cpp | 结构体数组：存放并遍历 3 个学生信息 | — |
+| 60_struct_alias.cpp | typedef 为结构体起别名，用别名 P 定义角色数组并遍历 | — |
+| 61_struct_pointer.cpp | 结构体指针作函数参数（S* / ->），在函数中修改实参 | — |
+| 62_struct_nest.cpp | 结构体嵌套：Student 内嵌 Message，成员赋值与聚合初始化 | — |
+| 63_struct_practise.cpp | 结构体练习：80 人随机投票选景点，票数最高者（同票按 A→D 优先） | — |
+| 64_struct_memory.cpp | 结构体内存对齐规则、补位与结构体总大小 | — |
+
+## 12 共用（同）体/联合体
+| 文件 | 主题 | 原名 |
+| --- | --- | --- |
+| 65_union.cpp | 共用体 union MoneyType：成员共享内存，与结构体对比 | — |
+| 66_union.cpp | 共用体成员地址、sizeof 与赋值覆盖 | — |
 
 ---
 
@@ -113,7 +129,7 @@
 - 目前所有 .cpp 里的代码都是整体注释掉的学习笔记形态，工程里**没有**未注释的 int main，所以直接生成会在链接阶段报 LNK2019。
 - 一个工程只能有一个 main：要运行某个文件，先取消它的注释，并确保同一时刻只有它一个 main；
   若两个文件都要保留 main，就右键其中一个 → 属性 → 从生成中排除 = 是。
-- 重新整理后已用 MSBuild 验证：Debug|x64 的 58 个 .cpp 全部编译通过（现代码全注释，链接需先启用一个 main）。
+- 重新整理后已用 MSBuild 验证：Debug|x64 的 66 个 .cpp 全部编译通过（现代码全注释，链接需先启用一个 main）。
 - 原始文件的完整备份在：C:\Users\江晚正愁余\Downloads\life\backup_Project3_20261124\Project3
 - 2026-11-27：解决方案/工程文件由 Project3.* 改名为 Project.*，旧的构建产物已移到
   C:\Users\江晚正愁余\Downloads\life\backup_Project_rename_20261127\，源文件本身没有任何改动。
@@ -121,4 +137,8 @@
 - 2026-12-05（二）：25.5_func_factorial_sum.cpp 改为 26_func_factorial_sum.cpp，其后编号全部顺延 +1。
 - 2026-12-09：06 数组与算法 末尾插入 37_arry_double.cpp（二维数组），其后编号全部顺延 +1；
   指针章节新增 45_pointer_void / 46_pointer_double / 47_pointer_array；字符串章节整体后移到 51–56，递归后移到 57–58。
-  指针章节后续课时的三个空占位文件（48/49/50）只保留在本地，没有上传 GitHub。
+  指针章节后续课时的三个空占位文件（48/49/50）当时只保留在本地，尚未上传 GitHub。
+- 2026-12-11：48/49/50 已补全并上传（二维数组与指针、函数指针、函数指针数组）；51 原为空模板，后已删除。
+- 2026-12-20：删除 51_string_template.cpp 后，其后的编号整体顺延 -1：字符串 51–55、递归 56–57；
+  新增 11 结构体（58–64）和 12 共用（同）体/联合体（65–66）两章，当前编号 01–66 连续。
+  新增课时中 58–60 来源为 GBK，已转存为 UTF-8（带 BOM），其余新增课时也统一为 UTF-8（带 BOM）/CRLF，代码与注释内容未改。
